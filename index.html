@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderlust Travel Agency — Jelajahi Dunia</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#" class="logo">Traevel<span>ku</span></a>
+    
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#paket">Paket Wisata</a></li>
+      <li><a href="#layanan">Layanan</a></li>
+      <li><a href="#pemesanan">Pemesanan</a></li>
+      <li><a href="#pemesanan" class="nav-cta">Pesan Sekarang</a></li>
+    </ul>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-badge">✦ Agen Perjalanan Terpercaya Sejak 2025</div>
+    <h1>Jelajahi <em>Keindahan</em><br>Dunia Bersamamu</h1>
+    <p>Temukan destinasi impianmu dengan paket wisata eksklusif kami. Dari pegunungan tropis hingga pantai eksotis, setiap perjalanan adalah cerita yang menunggu untuk ditulis.</p>
+    
+    <div class="hero-actions">
+      <a href="#paket" class="btn-primary">Lihat Paket Wisata →</a>
+      <a href="#pemesanan" class="btn-outline">Pesan Sekarang</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-number">99+</div>
+        <div class="stat-label">Destinasi</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">3K+</div>
+        <div class="stat-label">Pelanggan</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">15+</div>
+        <div class="stat-label">Pengalaman</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  
+  <section id="paket">
+    <div class="section-header">
+      <span class="section-eyebrow">Pilihan Terbaik Kami</span>
+      <h2 class="section-title">Paket Wisata <em>Unggulan</em></h2>
+    </div>
+
+    <div id="tambah-paket" class="add-paket-container">
+      <p style="font-size:0.8rem; font-weight:700; text-transform:uppercase; color:var(--text-muted); margin-bottom:0.75rem;">+ Tambah Paket Baru</p>
+      <div class="add-form-grid">
+        <div class="form-group">
+          <label>Nama Paket</label>
+          <input type="text" id="add-name" placeholder="Cth: Raja Ampat 5D4N" />
+        </div>
+        <div class="form-group">
+          <label>Destinasi</label>
+          <input type="text" id="add-dest" placeholder="Cth: Papua, Indonesia" />
+        </div>
+        <div class="form-group">
+          <label>Harga (Rp)</label>
+          <input type="number" id="add-price" placeholder="5000000" min="0" />
+        </div>
+        <div class="form-group">
+          <label>Durasi</label>
+          <input type="text" id="add-duration" placeholder="Cth: 5D4N" />
+        </div>
+        <div class="form-group">
+          <label>Kategori</label>
+          <select id="add-category">
+            <option value="Alam">Alam</option>
+            <option value="Budaya">Budaya</option>
+            <option value="Petualangan">Petualangan</option>
+            <option value="Pantai">Pantai</option>
+            <option value="Religi">Religi</option>
+          </select>
+        </div>
+        <div class="form-group" style="flex: 0 0 auto;">
+          <label>&nbsp;</label>
+          <button class="btn-primary" id="btnAddPaket" onclick="tambahPaket()" style="padding: 0.75rem 1.5rem;">+ Tambah</button>
+        </div>
+      </div>
+      <div id="add-error" style="color:#E05252; font-size:0.8rem; margin-top:0.5rem; display:none;"></div>
+    </div>
+
+    <div class="card-grid" id="paketGrid">
+      </div>
+  </section>
+
+  <section id="layanan" class="services-section">
+    <div class="services-inner">
+      <div class="section-header">
+        <span class="section-eyebrow" style="color: var(--gold);">Mengapa Pilih Kami</span>
+        <h2 class="section-title" style="color: var(--cream);">Layanan <em style="color: var(--gold);">Premium</em> Kami</h2>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <span class="feature-icon">🗺️</span>
+          <h4>Panduan Lokal Expert</h4>
+          <p>Pemandu wisata berpengalaman yang mengetahui setiap sudut destinasi untuk pengalaman autentik.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">🛡️</span>
+          <h4>Asuransi Perjalanan</h4>
+          <p>Setiap paket dilengkapi asuransi komprehensif sehingga Anda bisa berwisata dengan tenang.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">✈️</span>
+          <h4>Tiket & Akomodasi</h4>
+          <p>Kami urus semua — dari tiket pesawat, hotel, hingga transportasi lokal selama perjalanan.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">📞</span>
+          <h4>Support 24/7</h4>
+          <p>Tim kami siap membantu kapan pun Anda membutuhkan, bahkan di tengah perjalanan sekalipun.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pemesanan">
+    <div class="section-header">
+      <span class="section-eyebrow">Mulai Petualangan</span>
+      <h2 class="section-title">Form <em>Pemesanan</em> Paket</h2>
+    </div>
+
+    <div class="booking-wrapper">
+      <aside class="booking-info">
+        <h3>Siap Berangkat?</h3>
+        <p>Isi formulir pemesanan dengan lengkap dan tim kami akan segera menghubungi Anda dalam 1×24 jam untuk konfirmasi ketersediaan dan detail pembayaran.</p>
+        
+        <ul class="booking-features">
+          <li>Pembayaran fleksibel dengan DP 30%</li>
+          <li>Gratis konsultasi itinerary khusus</li>
+          <li>Batalkan gratis hingga 7 hari sebelum keberangkatan</li>
+          <li>Harga terbaik yang dijamin tanpa biaya tersembunyi</li>
+          <li>Proses cepat dan transparan</li>
+        </ul>
+      </aside>
+
+      <div class="booking-form">
+        <div class="form-card">
+          <form id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-nama">Nama Lengkap <span class="req">*</span></label>
+                <input type="text" id="f-nama" name="nama" placeholder="Budiman" />
+                <span class="error-msg" id="e-nama">Nama lengkap tidak boleh kosong.</span>
+              </div>
+              <div class="form-group">
+                <label for="f-email">Alamat Email <span class="req">*</span></label>
+                <input type="email" id="f-email" name="email" placeholder="budi@email.com" />
+                <span class="error-msg" id="e-email">Masukkan format email yang valid.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-telp">Nomor Telepon <span class="req">*</span></label>
+                <input type="tel" id="f-telp" name="telp" placeholder="08123456789" />
+                <span class="error-msg" id="e-telp">Nomor telepon harus berupa angka positif (min. 8 digit).</span>
+              </div>
+              <div class="form-group">
+                <label for="f-orang">Jumlah Peserta <span class="req">*</span></label>
+                <input type="number" id="f-orang" name="orang" placeholder="2" min="1" max="50" />
+                <span class="error-msg" id="e-orang">Jumlah peserta harus minimal 1 orang.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-paket">Pilih Paket Wisata <span class="req">*</span></label>
+                <select id="f-paket" name="paket">
+                  <option value="">— Pilih Paket —</option>
+                  <option>Bali Spiritual 4D3N</option>
+                  <option>Komodo Adventure 5D4N</option>
+                  <option>Yogyakarta Heritage 3D2N</option>
+                  <option>Raja Ampat Dive 7D6N</option>
+                  <option>Labuan Bajo Sunset 4D3N</option>
+                  <option>Lake Toba Majestic 4D3N</option>
+                </select>
+                <span class="error-msg" id="e-paket">Harap pilih salah satu paket wisata.</span>
+              </div>
+              <div class="form-group">
+                <label for="f-tgl">Tanggal Keberangkatan <span class="req">*</span></label>
+                <input type="date" id="f-tgl" name="tanggal" />
+                <span class="error-msg" id="e-tgl">Tanggal keberangkatan tidak boleh kosong.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group full">
+                <label>Kelas Perjalanan <span class="req">*</span></label>
+                <div class="radio-group" id="r-kelas">
+                  <label class="radio-label"><input type="radio" name="kelas" value="economy"> Economy</label>
+                  <label class="radio-label"><input type="radio" name="kelas" value="business"> Business</label>
+                  <label class="radio-label"><input type="radio" name="kelas" value="first"> First Class</label>
+                </div>
+                <span class="error-msg" id="e-kelas" style="margin-top:0.5rem">Pilih kelas perjalanan.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group full">
+                <label>Fasilitas Tambahan (Opsional)</label>
+                <div class="checkbox-group">
+                  <label class="checkbox-label"><input type="checkbox" name="fasilitas" value="airport"> Transfer Bandara</label>
+                  <label class="checkbox-label"><input type="checkbox" name="fasilitas" value="ins"> Asuransi Perjalanan</label>
+                  <label class="checkbox-label"><input type="checkbox" name="fasilitas" value="photo"> Fotografer Pribadi</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group full">
+                <label for="f-catatan">Catatan / Permintaan Khusus</label>
+                <textarea id="f-catatan" name="catatan" placeholder="Misalnya: alergi makanan, permintaan khusus kamar, dll."></textarea>
+              </div>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn-submit">Kirim Pemesanan →</button>
+            </div>
+          </form>
+
+          <div class="success-msg" id="successMsg">
+            🎉 Pemesanan Anda berhasil dikirim! Tim kami akan menghubungi Anda segera.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="footer-logo">Traevel<span>ku</span></a>
+      <p>Agen perjalanan terpercaya yang membantu Anda menemukan keindahan dunia sejak 2025. Kepuasan dan kenyamanan Anda adalah prioritas kami.</p>
+    </div>
+    
+    <div class="footer-col">
+      <h5>Destinasi Populer</h5>
+      <ul>
+        <li><a href="#">Bali & Nusa Penida</a></li>
+        <li><a href="#">Raja Ampat & Papua</a></li>
+        <li><a href="#">Yogyakarta & Borobudur</a></li>
+        <li><a href="#">Labuan Bajo & Komodo</a></li>
+        <li><a href="#">Danau toba & Sumatera utara</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Kontak Kami</h5>
+      <ul>
+        <li>📍 Jl. Alfalah IV, Glugur Darat 1, North Sumatera</li>
+        <li>📞 <a href="tel:+6281234567890">+62 812-3456-7890</a></li>
+        <li>📧 <a href="mailto:halo@Traevelku.id">halo@Traevelku.id</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Traevelku Travel Agency. Made with ❤️ for Adventure.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
